@@ -26,7 +26,7 @@ else
   Q :=
 endif
 
-HOSTCC := gcc
+HOSTCC ?= gcc
 
 .PHONY: all clean distclean
 
